@@ -58,13 +58,18 @@ A web platform project focused on managing charity members and donations. The wo
 Building this project is helping me practice real-world database security, authentication, authorization, and full-stack workflows.
 
 📈 GitHub Overview
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&title_color=00D9A6&icon_color=00D9A6&text_color=C9D1D9&bg_color=0D1117&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&title_color=00D9A6&text_color=C9D1D9&bg_color=0D1117" alt="Top languages" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D1117&stroke=30363D&ring=00D9A6&fire=00D9A6&currStreakLabel=00D9A6&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub contribution streak" /></div>🐍 Contribution Activity
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=remedanawol33-star
+E&show_icons=true&hide_border=true&title_color=00D9A6&icon_color=00D9A6&text_color=C9D1D9&bg_color=0D1117&rank_icon=github" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=remedanawol33-star
+&layout=compact&hide_border=true&title_color=00D9A6&text_color=C9D1D9&bg_color=0D1117" alt="Top languages" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=remedanawol33-star
+&hide_border=true&background=0D1117&stroke=30363D&ring=00D9A6&fire=00D9A6&currStreakLabel=00D9A6&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub contribution streak" /></div>🐍 Contribution Activity
 <!-- To enable the animated snake: add the workflow from
      https://github.com/Platane/snk to your profile repository's Actions workflows,
      then replace YOUR_GITHUB_USERNAME and commit the generated SVG to the output branch. --><div align="center">
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" alt="Animated contribution snake (enable the GitHub Actions workflow to generate this image)" width="100%" />
+<img src="https://raw.githubusercontent.com/remedanawol33-star
+/remedanawol33-star
+/output/github-contribution-grid-snake.svg" alt="Animated contribution snake (enable the GitHub Actions workflow to generate this image)" width="100%" />
 </div>💡 Developer Mindset
 <div align="center">Learn. Build. Debug. Improve. Repeat.
 
